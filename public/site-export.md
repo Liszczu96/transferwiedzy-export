@@ -1,6 +1,6 @@
 # Eksport treści Transfer Wiedzy UEW
 
-Data eksportu: 2026-12-07T15:22:29.144530+00:00
+Data eksportu: 2026-12-08T15:30:06.568337+00:00
 Źródło: https://transferwiedzy.uew.pl
 
 ## Strony i wpisy
@@ -9,7 +9,7 @@ Data eksportu: 2026-12-07T15:22:29.144530+00:00
 
 - Typ: page
 - URL: https://transferwiedzy.uew.pl/bony-na-innowacje-w-ramach-inicjatywy-step/
-- Ostatnia modyfikacja: 2026-11-04T15:42:53
+- Ostatnia modyfikacja: 2026-12-08T15:27:51
 
 Bony na innowacje w ramach inicjatywy STEP
 Cel główny projektu to zwiększenie skali i jakości projektów B+R realizowanych przez dolnośląskie MŚP w obszarze technologii wspieranych przez STEP. Cele bezpośrednie obejmują: wzrost liczby firm realizujących prace B+R, poprawę jakości współpracy biznes–nauka, zwiększenie potencjału komercjalizacji wyników badań  oraz wzmocnienie odporności i transformacji technologicznej gospodarki regionu.
@@ -21,14 +21,18 @@ czystych i zasobooszczędnych technologii (clean tech)
 Przedmiotem projektu jest przygotowanie i realizacja dwóch powiązanych form wsparcia: niefinansowego doradztwa ( etap I) oraz grantów na B+R (etap II).
 Projekt w bazie projektów
 Aktualności
-RUSZA NABÓR NA WSPARCIE FINASOWE !!!
-od 02.11 do 14.12 można składać wnioski do ETAPU II na wsparcie finansowe.
-Regulamin projektu, zasady naboru oraz wzory dokumentów znajdują się poniżej
-SPOTKANIE INFORMACYJNE – zapraszamy na spotkanie informacyjne online. Już 04.11.2026 o godzinie 10.00 na platformie teams.
-Link do formularza rejestracyjnego: Spotkanie informacyjne 04.11.2026 – Wypełnij formularz
-WYDŁUŻAMY NABÓR NA WSPARCIE NIEFINANSOWE DO 10.11.2026
-Z uwagi na problemy techniczne, wydłużamy termin naboru wniosków do Etapu I do 10.11.2026 r do godz. 23.59.
-Regulamin projektu, zasady naboru oraz wzory dokumentów znajdują się poniżej
+II NABÓR NA WSPARCIE NIEFINANSOWE
+Zapraszamy do składania wniosków do Etapu I o wsparcie niefinansowe.
+Nabór Wniosków o udzielenie wsparcia niefinansowego jest prowadzony:
+od dnia 15.12.2026 r. od godziny 07:00 ;
+do dnia 15.01.2027 r. do godziny 23:59 .
+Dokumenty do naboru są dostępne na stronie. Z uwagi na wprowadzenie nieznacznych zmian w dokumentach, prosimy o pobranie najnowszych wersji dokumentów.
+Wyniki I Naboru ETAPU I na wsparcie niefinansowe.
+Zakończyła się ocena wniosków złożonych w ramach naboru nr 1 do Etapu I na wsparcie niefinansowe. Łącznie wpłynęło 17 wniosków z czego 14 zostało oceniony pozytywnie, a 3 nie spełniły kryteriów oceny. Z wynikami mogą się państwo zapoznać tutaj( pozytywne i negatywne ).
+Z Wnioskodawcami, którzy zostali ocenieni pozytywnie w najbliższych dniach będą kontaktować się brokerzy Innowacji.
+NABÓR NA WSPARCIE FINANSOWE
+Do 05.02.2027 r. można składać wnioski do Etapu II na wsparcie finansowe
+Regulamin projektu, zasady naboru oraz wzory dokumentów znajdują się poniżej.
 Prezentacja po spotkaniu informacyjnym dostępna tutaj
 W przypadku dodatkowych pytań prosimy o kierowanie ich na adres mailowy: step@ue.wroc.pl
 Dla kogo jest projekt?
@@ -39,35 +43,35 @@ Ogłoszenie naboru wsparcie niefinansowe
 Umowa wsparcia niefinansowego
 Kryteria oceny formalnej i merytorycznej (ETAP I)
 Wniosek o przyznanie grantu (ETAP I)
-Zał nr 1 do wniosku. Oświadczenie o spełnianiu kryteriow MŚP
+Zał nr 1 do wniosku. Oświadczenie o spełnianiu kryteriów MŚP
 Zał. nr 2 do wniosku. Formularz informacji de minimis
-Zał. 3 do wniosku – Oswiadczenie o otrzymanej/nieotrzymanej pomocy de minimis
-Załacznik 5 do wniosku – Klauzula RODO
+Zał. nr 3 do wniosku – Oświadczenie o otrzymanej/nieotrzymanej pomocy de minimis
+Zał. nr 5 do wniosku – Klauzula RODO
 Dokumenty projektowe – ETAP 2
 Regulamin naboru
 Ogłoszenie naboru wsparcie finansowe
 Umowa wsparcia finansowego
 Kryteria oceny formalnej i merytorycznej (ETAP II)
 Wniosek o przyznanie grantu (ETAP II)
-Zał nr 1 do wniosku. Oświadczenie o spełnianiu kryteriow MŚP
+Zał nr 1 do wniosku. Oświadczenie o spełnianiu kryteriów MŚP
 Zał. nr 2 do wniosku. Formularz informacji de minimis
-Zał. 3 do wniosku – Oswiadczenie o otrzymanej/nieotrzymanej pomocy de minimis
+Zał. 3 do wniosku – Oświadczenie o otrzymanej/nieotrzymanej pomocy de minimis
 Załącznik 5 do wniosku – Klauzula RODO
 Harmonogram projektu
 RUNDA 1
 Rekrutacja do wsparcia niefinansowego do Etapu 1: wrzesień – październik 2026
-Realizacja wsparcia niefinansowego w Etapie 1: listopad 2026
-Nabór wniosków do Etapu 2: listopad – grudzień 2026
-Ocena wniosków Etapu 2: grudzień 2026
-RUNDA 2
-Rekrutacja do wsparcia niefinansowego do Etapu 1: listopad 2026
-Realizacja wsparcia niefinansowego w Etapie 1: grudzień 2026
-Nabór wniosków do Etapu 2: styczeń 2027
+Realizacja wsparcia niefinansowego w Etapie 1: grudzień 2026 – styczeń 2027
+Nabór wniosków do Etapu 2: grudzień 2026 -luty 2027
 Ocena wniosków Etapu 2: luty 2027
+RUNDA 2
+Rekrutacja do wsparcia niefinansowego do Etapu 1: grudzień 2026 -styczeń 2027
+Realizacja wsparcia niefinansowego w Etapie 1: styczeń – luty 2027
+Nabór wniosków do Etapu 2: marzec 2027
+Ocena wniosków Etapu 2: kwiecień 2027
 RUNDA 3
-Rekrutacja do wsparcia niefinansowego do Etapu 1: grudzień 2026
-Realizacja wsparcia niefinansowego w Etapie 1: styczeń 2027
-Nabór wniosków do Etapu 2: luty 2027
+Rekrutacja do wsparcia niefinansowego do Etapu 1: luty 2027
+Realizacja wsparcia niefinansowego w Etapie 1: marzec 2027
+Nabór wniosków do Etapu 2: marzec 2027
 Ocena wniosków Etapu 2: marzec 2027
 Pytania i odpowiedzi
 1. Kto może wziąć udział w projekcie?
@@ -832,19 +836,103 @@ Lorem Ipsum  is simply dummy text of the printing and typesetting industry. Lor
 
 ## Media i dokumenty
 
+### Ogloszenie naboru wsparcie finansowe
+
+- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/12/Ogloszenie-naboru-wsparcie-finansowe.docx
+- Typ pliku: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+- Ostatnia modyfikacja: 2026-12-08T15:11:46
+- Podpis: Ogloszenie naboru wsparcie finansowe
+
+### Zal-nr-1-do-wniosku.-Oswiadczenie-o-spelnianiu-kryteriow-MSP
+
+- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/12/Zal-nr-1-do-wniosku.-Oswiadczenie-o-spelnianiu-kryteriow-MSP.doc
+- Typ pliku: application/msword
+- Ostatnia modyfikacja: 2026-12-08T14:42:47
+- Podpis: Zal-nr-1-do-wniosku.-Oswiadczenie-o-spelnianiu-kryteriow-MSP
+
+### Zal-nr-5-do-wniosku-Klauzula-RODO
+
+- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/12/Zal-nr-5-do-wniosku-Klauzula-RODO.docx
+- Typ pliku: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+- Ostatnia modyfikacja: 2026-12-08T14:42:44
+- Podpis: Zal-nr-5-do-wniosku-Klauzula-RODO
+
+### Kryteria-oceny-formalnej-i-merytorycznej-ETAP-I
+
+- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/12/Kryteria-oceny-formalnej-i-merytorycznej-ETAP-I.pdf
+- Typ pliku: application/pdf
+- Ostatnia modyfikacja: 2026-12-08T14:42:42
+- Podpis: Kryteria-oceny-formalnej-i-merytorycznej-ETAP-I
+
+### Zal.-3-do-wniosku-Oswiadczenie-o-pomocy-de-minimis
+
+- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/12/Zal.-3-do-wniosku-Oswiadczenie-o-pomocy-de-minimis.docx
+- Typ pliku: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+- Ostatnia modyfikacja: 2026-12-08T14:41:43
+- Podpis: Zal.-3-do-wniosku-Oswiadczenie-o-pomocy-de-minimis
+
+### Umowa-wsparcia-niefinansowego
+
+- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/12/Umowa-wsparcia-niefinansowego.pdf
+- Typ pliku: application/pdf
+- Ostatnia modyfikacja: 2026-12-08T14:41:41
+- Podpis: Umowa-wsparcia-niefinansowego
+
+### Zal.-nr-2-Formularz-informacji-de-minimis
+
+- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/12/Zal.-nr-2-Formularz-informacji-de-minimis.xlsx
+- Typ pliku: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+- Ostatnia modyfikacja: 2026-12-08T14:41:39
+- Podpis: Zal.-nr-2-Formularz-informacji-de-minimis
+
+### Ogloszenie naboru wsparcie niefinansowe
+
+- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/12/Ogloszenie-naboru-wsparcie-niefinansowe.docx
+- Typ pliku: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+- Ostatnia modyfikacja: 2026-12-08T14:41:36
+- Podpis: Ogloszenie naboru wsparcie niefinansowe
+
+### Regulamin-naboru
+
+- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/12/Regulamin-naboru.pdf
+- Typ pliku: application/pdf
+- Ostatnia modyfikacja: 2026-12-08T14:41:33
+- Podpis: Regulamin-naboru
+
+### Wniosek-o-przyznanie-grantu-ETAP-I
+
+- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/12/Wniosek-o-przyznanie-grantu-ETAP-I.docx
+- Typ pliku: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+- Ostatnia modyfikacja: 2026-12-08T14:41:31
+- Podpis: Wniosek-o-przyznanie-grantu-ETAP-I
+
+### Bony_STEP_spotkanie_projektowe
+
+- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/12/Bony_STEP_spotkanie_projektowe.pptx
+- Typ pliku: application/vnd.openxmlformats-officedocument.presentationml.presentation
+- Ostatnia modyfikacja: 2026-12-08T14:34:25
+- Podpis: Bony_STEP_spotkanie_projektowe
+
+### Wniki_negatywne
+
+- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/12/Wniki_negatywne.pdf
+- Typ pliku: application/pdf
+- Ostatnia modyfikacja: 2026-12-07T16:52:30
+- Podpis: Wniki_negatywne
+
+### Wyniki_pozytywne
+
+- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/12/Wyniki_pozytywne.pdf
+- Typ pliku: application/pdf
+- Ostatnia modyfikacja: 2026-12-07T16:52:26
+- Podpis: Wyniki_pozytywne
+
 ### Zał. nr 2 Formularz informacji de minimis
 
 - URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/11/Zal.-nr-2-Formularz-informacji-de-minimis.xlsx
 - Typ pliku: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
 - Ostatnia modyfikacja: 2026-11-04T15:36:10
 - Podpis: Zał. nr 2 Formularz informacji de minimis
-
-### Ogloszenie naboru wsparcie finansowe
-
-- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/10/Ogloszenie-naboru-wsparcie-finansowe.pdf
-- Typ pliku: application/pdf
-- Ostatnia modyfikacja: 2026-10-30T16:52:32
-- Podpis: Ogloszenie naboru wsparcie finansowe
 
 ### Zal. II do Regulaminu – Wniosek o przyznanie grantu (ETAP II)
 
@@ -888,32 +976,11 @@ Lorem Ipsum  is simply dummy text of the printing and typesetting industry. Lor
 - Ostatnia modyfikacja: 2026-10-30T16:51:56
 - Podpis: Załacznik 5 do wniosku – Klauzula RODO (ETAP II)
 
-### Ogloszenie naboru wsparcie niefinansowe_wydłużenie
-
-- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/10/Ogloszenie-naboru-wsparcie-niefinansowe_wydluzenie.pdf
-- Typ pliku: application/pdf
-- Ostatnia modyfikacja: 2026-10-27T09:19:14
-- Podpis: Ogloszenie naboru wsparcie niefinansowe_wydłużenie
-
 ### AACSB-logo-member-reverse-color-RGB (1)
 
 - URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/10/AACSB-logo-member-reverse-color-RGB-1.png
 - Typ pliku: image/png
 - Ostatnia modyfikacja: 2026-10-23T13:46:26
-
-### STEP_Spotkanie informacyjne 14.10.2026
-
-- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/10/STEP_Spotkanie-informacyjne-14.10.2026.pdf
-- Typ pliku: application/pdf
-- Ostatnia modyfikacja: 2026-10-14T17:14:36
-- Podpis: STEP_Spotkanie informacyjne 14.10.2026
-
-### Załacznik 5 do wniosku – Klauzula RODO
-
-- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/10/Zalacznik-5-do-wniosku-Klauzula-RODO.docx
-- Typ pliku: application/vnd.openxmlformats-officedocument.wordprocessingml.document
-- Ostatnia modyfikacja: 2026-10-14T17:10:32
-- Podpis: Załacznik 5 do wniosku – Klauzula RODO
 
 ### Zał. 3 do wniosku – Oswiadczenie o otrzymanej_nieotrzymanej pomocy de minimis
 
@@ -921,13 +988,6 @@ Lorem Ipsum  is simply dummy text of the printing and typesetting industry. Lor
 - Typ pliku: application/vnd.openxmlformats-officedocument.wordprocessingml.document
 - Ostatnia modyfikacja: 2026-10-14T16:56:41
 - Podpis: Zał. 3 do wniosku – Oswiadczenie o otrzymanej_nieotrzymanej pomocy de […]
-
-### Zał nr 1 do wniosku. Oświadczenie o spełnianiu kryteriow MŚP
-
-- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/10/Zal-nr-1-do-wniosku.-Oswiadczenie-o-spelnianiu-kryteriow-MSP.doc
-- Typ pliku: application/msword
-- Ostatnia modyfikacja: 2026-10-14T16:56:39
-- Podpis: Zał nr 1 do wniosku. Oświadczenie o spełnianiu kryteriow MŚP
 
 ### UEW_logo80_poziom_kolor_rgb_PL
 
@@ -966,27 +1026,6 @@ Lorem Ipsum  is simply dummy text of the printing and typesetting industry. Lor
 - URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/09/spring-notebook-book-perspective-159682-159682.jpg
 - Typ pliku: image/jpeg
 - Ostatnia modyfikacja: 2026-09-15T11:15:36
-
-### Zal. V do Regulaminu – Kryteria oceny formalnej i merytorycznej (ETAP I)_11.08
-
-- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/09/Zal.-V-do-Regulaminu-Kryteria-oceny-formalnej-i-merytorycznej-ETAP-I_11.08.pdf
-- Typ pliku: application/pdf
-- Ostatnia modyfikacja: 2026-09-15T09:56:26
-- Podpis: Zal. V do Regulaminu – Kryteria oceny formalnej i merytorycznej […]
-
-### Zal. III do Regulaminu – Umowa wsparcia niefinansowego
-
-- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/09/Zal.-III-do-Regulaminu-Umowa-wsparcia-niefinansowego.pdf
-- Typ pliku: application/pdf
-- Ostatnia modyfikacja: 2026-09-15T09:56:24
-- Podpis: Zal. III do Regulaminu – Umowa wsparcia niefinansowego
-
-### Ogloszenie naboru wsparcie niefinansowe
-
-- URL: https://transferwiedzy.uew.pl/wp-content/uploads/sites/50/2026/09/Ogloszenie-naboru-wsparcie-niefinansowe.pdf
-- Typ pliku: application/pdf
-- Ostatnia modyfikacja: 2026-09-15T09:56:15
-- Podpis: Ogloszenie naboru wsparcie niefinansowe
 
 ### pexels-photo-5831672-5831672
 
