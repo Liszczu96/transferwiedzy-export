@@ -1,6 +1,6 @@
 # Eksport treści Transfer Wiedzy UEW
 
-Data eksportu: 2026-12-10T19:42:24.862895+00:00
+Data eksportu: 2026-12-11T20:53:59.291827+00:00
 Źródło: https://transferwiedzy.uew.pl
 
 ## Strony i wpisy
@@ -9,7 +9,7 @@ Data eksportu: 2026-12-10T19:42:24.862895+00:00
 
 - Typ: page
 - URL: https://transferwiedzy.uew.pl/bony-na-innowacje-w-ramach-inicjatywy-step/
-- Ostatnia modyfikacja: 2026-12-08T15:27:51
+- Ostatnia modyfikacja: 2026-12-11T13:45:55
 
 Bony na innowacje w ramach inicjatywy STEP
 Cel główny projektu to zwiększenie skali i jakości projektów B+R realizowanych przez dolnośląskie MŚP w obszarze technologii wspieranych przez STEP. Cele bezpośrednie obejmują: wzrost liczby firm realizujących prace B+R, poprawę jakości współpracy biznes–nauka, zwiększenie potencjału komercjalizacji wyników badań  oraz wzmocnienie odporności i transformacji technologicznej gospodarki regionu.
@@ -21,6 +21,12 @@ czystych i zasobooszczędnych technologii (clean tech)
 Przedmiotem projektu jest przygotowanie i realizacja dwóch powiązanych form wsparcia: niefinansowego doradztwa ( etap I) oraz grantów na B+R (etap II).
 Projekt w bazie projektów
 Aktualności
+ZAPRASZAMY NA SPOTKANIE INFORMACYJNE DOTYCZĄCE NABORU NA WSPARCIE NIEFINANSOWE
+Zapraszamy na spotkanie informacyjne dotyczące projektu pn: Bony na innowacje w ramach inicjatywy STEP.
+Podczas spotkania opowiemy o naborze do Etapu I, kryteriach oceny oraz przebiegu procesu doradztwa . Celem Etapu I jest wparcie doradcze w dopracowaniu pomysłu, nawiązaniu współpracy z jednostką naukową i zbadanie potencjału rynkowego pomysłu.
+Odpowiemy też na wszystkie pytania podczas sesji pytań i odpowiedzi . Dlatego zachęcamy do zadania pytań wcześniej w formularzu rejestracyjnym lub mailowo step@ue.wroc.pl
+Aby zarejestrować się na spotkanie, prosimy o wypełnienie formularza:
+Spotkanie informacyjne 17.12.2026 – Wypełnij formularz
 II NABÓR NA WSPARCIE NIEFINANSOWE
 Zapraszamy do składania wniosków do Etapu I o wsparcie niefinansowe.
 Nabór Wniosków o udzielenie wsparcia niefinansowego jest prowadzony:
