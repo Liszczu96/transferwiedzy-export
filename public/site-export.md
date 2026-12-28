@@ -1,6 +1,6 @@
 # Eksport treści Transfer Wiedzy UEW
 
-Data eksportu: 2026-12-27T11:10:14.141974+00:00
+Data eksportu: 2026-12-28T13:07:48.763293+00:00
 Źródło: https://transferwiedzy.uew.pl
 
 ## Strony i wpisy
